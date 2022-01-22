@@ -15,4 +15,3 @@
 11]||		Check the availability of rangoli|
 12]||		Check the availability of colour|
 		
-# 4.2 FUNCTION TREE
