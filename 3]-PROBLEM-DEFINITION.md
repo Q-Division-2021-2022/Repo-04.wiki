@@ -11,7 +11,7 @@
 9]|How much quantity of rangoli should each compartment hold ? | 50g|Constraint|		          
 10]|It should work on hard surface / smooth surface?|Both|Function|       		
 11]|Do you want music to be played while dispensing Rangoli?|yes|Function|			
-12]|Do you want to get indicated when the container is empty?|yes|			         
+12]|Do you want to get indicated when the container is empty?|yes|Function|			         
 13]|What should be the time taken to complete rangoli ?|10 min|Constraint|	         
 14]|Do you need compartment to differentiate colours ?|yes|Function|
 15]|Do you want to get indicated if there is a barrier?|yes|Function|				
