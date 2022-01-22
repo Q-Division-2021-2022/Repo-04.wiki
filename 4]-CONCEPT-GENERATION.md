@@ -13,4 +13,5 @@
 9]||		Move the bot to the right||
 10]||		Place a sensor when rangoli gets over|
 11]||		Check the availability of rangoli|
-12]||		Check the availability of colour|		
+12]||		Check the availability of colour|
+		
