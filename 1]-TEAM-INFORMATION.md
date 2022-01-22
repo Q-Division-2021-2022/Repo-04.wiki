@@ -1,7 +1,5 @@
-# Engineering Exploration
-## TOPIC: RANGOLI BOT
+#  TOPIC: RANGOLI BOT
 ## TEAM-04
-### TEAM Information:
 |SL. NO|TEAM MEMBER|USN|ROLL NO|MOB. NO|
 |------|-----------|---|-------|-------|
 |1|PRATAPKUMAR BHAJANTRI|01FE21BCS299|1707|7338435817|
