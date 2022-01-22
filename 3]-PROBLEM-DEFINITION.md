@@ -1,7 +1,7 @@
 |Sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 1]|What is the budget ?|	2500/-|	Constraint|
-2] |What should be the size of Rangoi Bot ?|	1ft*1ft*1ft|Constraint|			
+2] |What should be the size of Rangoli Bot ?|	1ft*1ft*1ft|Constraint|			
 3]| What is the shape of the Rangoli bot ?|	Spherical|Objective|		
 4]|Do you want to get indicated whether it is on/off with LED light ?| yes|Function|
 5]|It should be self working or semi automatic ?|Semi-automatic	|Function|
