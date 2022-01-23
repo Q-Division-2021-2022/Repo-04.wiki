@@ -21,9 +21,14 @@ Total	|35|36|0|5|-5|
 						
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----------|---------|---------------|---------------------------|	
- 1]|        Safety|        +| moderately safe to use|
+ |1|        Safety|        +| moderately safe to use|
 ||ease of use |+|it involves bit less programing|
 ||portability|++|it is very easy to carry|
 ||use of standard parts|++|it contains many standard parts like arduino board and etc|
 ||cost|-|require many expensive products like sensors and etc|
+|2|safety|dantum|this is used asdantum|
+||ease of use |dantum|this is used as dantum|
+||portability|dantum|this is used as dantum|
+||use of standard products |dantum|this is used as dantum|
+||cost|dantum|this is used as dantum|
         						
