@@ -47,12 +47,13 @@
     Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly.
     
    ### 3.4  IDENTIFY CLIENT'S CONSTRAINTS
-           Identified constraints 
-          1] Cost of the machine should be within Rs. 2500/-
-          2] Machine dimensions should be 1 cubic ft
-          3] machine should be maximum 500 gm
-          4] machine should design one rangoli at a time 
-          5] machine should take maximum 5 minutes to complete one design
+|Sl. No | Identified constraints| 
+|-------|-----------------------|
+| 1]| Cost of the machine should be within Rs. 2500/-|
+  2]|Machine dimensions should be 1 cubic ft|
+  3]| machine should be maximum 500 gm|
+  4]| machine should design one rangoli at a time |
+  5]| machine should take maximum 5 minutes to complete one design|
       
        
 
@@ -60,18 +61,18 @@
    Design a Rangoli Bot  which is able to draw Required rangoli, should be light weight and user friendly. Machine must not exceed the budget of Rs3000 & dimensions must not exceed 1ft by 1ft by 1ft. Should be able to store at least 200gm of rangoli with 2 available color options, and should complete one design in 2 mins.
      
 
-###     ESTABLISH FUNCTIONS 3.5
+###  ESTABLISH FUNCTIONS 3.5
 
 
-      |Sl.no | Functions|
-      |----- |---------|
-       1]|   Machine will check the availability of Rangoli|
-       2]|   Alert after completion of design|
-       3]|   Machine should alert if rangoli is empty|
+|Sl.no| Functions|
+|-----|----------|
+1]|Machine will check the availability of Rangoli|
+2]|Alert after completion of design|
+3]|Machine should alert if rangoli is empty|
  
 
-     ### PROBLEM DEFINITION 1.3
-    Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white pattern should have choice of two designs and has to indicate when the design is complete
+### PROBLEM DEFINITION VERSION 1.3
+Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white pattern should have choice of two designs and has to indicate when the design is complete
      
         
  
