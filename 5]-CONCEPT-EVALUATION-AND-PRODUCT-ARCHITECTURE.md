@@ -26,9 +26,9 @@ Total	|35|36|0|5|-5|
 ||portability|++|it is very easy to carry|
 ||use of standard parts|++|it contains many standard parts like arduino board and etc|
 ||cost|-|require many expensive products like sensors and etc|
-|2|safety|dantum|this is used asdantum|
-||ease of use |dantum|this is used as dantum|
-||portability|dantum|this is used as dantum|
-||use of standard products |dantum|this is used as dantum|
-||cost|dantum|this is used as dantum|
+|2|safety|datum|this is used as datum|
+||ease of use |datum|this is used as datum|
+||portability|datum|this is used as datum|
+||use of standard products |datum|this is used as datum|
+||cost|datum|this is used as datum|
         						
