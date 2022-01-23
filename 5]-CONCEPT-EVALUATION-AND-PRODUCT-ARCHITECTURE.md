@@ -36,5 +36,10 @@ Total	|35|36|0|5|-5|
 ||portability|-|not easy to carry because of its size |
 ||use of standard of parts |-|no products like arduino board |
 ||cost|+|it does not require use of expensive products|
+|4|safety|-|poorlysafe to use|
+||ease of use |-|need much complex programming |
+||portability|+|easy to carry because of its size(small)|
+||use of standard parts |+|use of parts like sensors,ardunio board \
+||cost|-|need much expensive because of products like arduino,sensors,wheels etc...|
 
         						
