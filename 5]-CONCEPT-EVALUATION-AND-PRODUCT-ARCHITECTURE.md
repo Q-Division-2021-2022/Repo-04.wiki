@@ -31,10 +31,10 @@ Total	|35|36|0|5|-5|
 ||portability|datum|this is used as datum|
 ||use of standard products |datum|this is used as datum|
 ||cost|datum|this is used as datum|
-|3|saftey|plus |moderately safe to use |
+|3|safety|plus |moderately safe to use |
 ||ease of use|plus |less programming needed|
-||portability|plus |not easy to carry because of its size |
-||use of standard of parts |plus |no products like arduino board |
+||portability|minus |not easy to carry because of its size |
+||use of standard of parts |minus |no products like arduino board |
 ||cost|plus|it does not require use of expensive products|
 |4|safety|minus|poorlysafe to use|
 ||ease of use |minus|need much complex programming |
