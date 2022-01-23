@@ -15,3 +15,5 @@
 11]||		Check the availability of rangoli|
 12]||		Check the availability of colour|
 		
+# 4.2 FUNNCTION TREE
+![RANGOLI BOT](https://user-images.githubusercontent.com/97696211/150672738-aa02cf65-7d80-45f6-b64b-67ac8babc44f.png)
