@@ -8,4 +8,9 @@ Use of standard parts|
 Cost|					
 Score(+)|					
 Score (-)|					
-Total	|				
+Total	|
+## 5.1 JUSTIFICATION FOR SCORE GIVEN
+						
+|Design No.|Objective|Score Allocated|Justification for the Score|
+|----------|---------|---------------|---------------------------|	
+							
