@@ -61,7 +61,7 @@ Design a rangoli bot, which is able to draw Required rangoli, should be light we
    Design a Rangoli Bot  which is able to draw Required rangoli, should be light weight and user friendly. Machine must not exceed the budget of Rs3000 & dimensions must not exceed 1ft by 1ft by 1ft. Should be able to store at least 200gm of rangoli with 2 available color options, and should complete one design in 2 mins.
      
 
-###  ESTABLISH FUNCTIONS 3.5
+### 3.5 ESTABLISH FUNCTIONS 
 
 
 |Sl.no| Functions|
