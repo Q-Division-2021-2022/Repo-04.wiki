@@ -34,9 +34,18 @@
  3]|   number of operations|    the machine should work fine at least 12-14 times
  4]|   materials used to build| materials used to build must be non-toxic
  5]|   number of designs drawn at a time| the one selected design drawn at a time
+  
 
+###  3.3 IDENTIFYING CLIENT'S OBJECTIVES   
+   |Sl.no| Objectives|
+   |-----|-----------|
+   1]|    Should be user friendly|
+   2]|    should be portable|
+   3]|    should be light weight|
+   
+ 
 
-
+ 
 
 
 
