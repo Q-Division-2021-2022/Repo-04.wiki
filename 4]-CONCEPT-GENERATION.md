@@ -19,7 +19,7 @@
 ![RANGOLI BOT](https://user-images.githubusercontent.com/97696211/150672738-aa02cf65-7d80-45f6-b64b-67ac8babc44f.png)
 
 
-# 4.3 morphological chart
+# 4.3 MORPHOLOGICAL CHART
 |SL.NO|SUB FUNCTIONS|MEANS|M 1|M 2|M 3| 
 |-----|-------------|-----|---|---|---|
 |1|Drawing of rangoli|stencils,rollers,rongoli pen|![](https://rukminim1.flixcart.com/image/832/832/k0tw13k0/rangoli-stencil/f/2/m/rangoli-stencil-pack-of-10-100yellow-original-imafkj657zzr678h.jpeg?q=70)|![](https://m.media-amazon.com/images/I/71MSeP6zRjL._SL1500_.jpg)|![](https://m.media-amazon.com/images/I/51ddRUkwRmL._SL1156_.jpg)|
