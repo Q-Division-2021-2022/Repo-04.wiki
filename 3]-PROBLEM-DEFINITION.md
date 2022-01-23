@@ -64,7 +64,7 @@
 
 
       |Sl.no | Functions|
-      |-----|---------|
+      |----- |---------|
        1]|   Machine will check the availability of Rangoli|
        2]|   Alert after completion of design|
        3]|   Machine should alert if rangoli is empty|
