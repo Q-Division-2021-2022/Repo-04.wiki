@@ -48,7 +48,7 @@
     
    ### 3.4  IDENTIFY CLIENT'S CONSTRAINTS
            Identified constraints 
-          1] Cost of the machine should be within Rs. 4000/-
+          1] Cost of the machine should be within Rs. 2500/-
           2] Machine dimensions should be 1 cubic ft
           3] machine should be maximum 500 gm
           4] machine should design one rangoli at a time 
