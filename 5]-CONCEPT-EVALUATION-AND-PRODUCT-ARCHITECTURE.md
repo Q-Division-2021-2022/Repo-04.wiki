@@ -45,5 +45,11 @@ Total	|35|36|0|5|-5|
 ## 5.2 SELECTED DESIGN
 ![DESIGN 1234](https://user-images.githubusercontent.com/97696211/150692767-647b29f2-adc2-488c-a22e-47b10f3cca8c.jpg)
 
+## 5.3 PRODUCT ARCHITECTURE
+## 5.4 FUNCTION CLUSTERING
+        ![FUNCTION CLUSTRING](https://user-images.githubusercontent.com/97696211/150693277-7007678d-6f11-44b9-9450-32666313b0c2.png)
 
-        						
+
+
+
+						
