@@ -42,4 +42,8 @@ Total	|35|36|0|5|-5|
 ||use of standard parts |+|use of parts like sensors,ardunio board \
 ||cost|-|need much expensive because of products like arduino,sensors,wheels etc...|
 
+## SELECTED DESIGN
+![DESIGN 1234](https://user-images.githubusercontent.com/97696211/150692767-647b29f2-adc2-488c-a22e-47b10f3cca8c.jpg)
+
+
         						
