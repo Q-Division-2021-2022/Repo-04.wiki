@@ -30,7 +30,7 @@
 |Sl.no|Observation from survey |Requirements| 
 |-----|------------------------|------------|
 
-1]
+1]| cost|  Machine should be built with minimum budget|
 
 
 
