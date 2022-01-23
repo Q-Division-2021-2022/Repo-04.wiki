@@ -14,9 +14,9 @@ Ease of use|8|plus|Datum |plus|	minus|
 Portability|9|plus plus|Datum |	minus|plus|				
 Use of standard parts|6|plus plus|Datum |minus|plus|					
 Cost|7|	minus|Datum |plus|minus|			
-Score(+)|35|					
-Score (-)|-|					
-Total	|35|
+Score(+)|35|43|0|20|15|					
+Score (-)|-|-7|0|-15|-20|					
+Total	|35|36|0|5|-5|
 ## 5.1 JUSTIFICATION FOR SCORE GIVEN
 						
 |Design No.|Objective|Score Allocated|Justification for the Score|
