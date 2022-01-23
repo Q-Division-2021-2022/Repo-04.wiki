@@ -25,10 +25,12 @@
 20]|What warranty period do you expect ?|2 years|Constraint|			         
 21]|When do you need the Rangoli Bot ?| 3 months|Constraint|	
 
+### 3.2 BASIC SURVEY AND REQUIREMENTS
 
+|Sl.no|Observation from survey |Requirements| 
+ |---| |----------------------| |-----------|
 
-
-
+1]
 
 
 
