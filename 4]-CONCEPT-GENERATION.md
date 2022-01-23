@@ -30,11 +30,11 @@
 |6|indentication of obstracle|buzzer,bip of LED light,pneumatic sensor|![](https://rukminim1.flixcart.com/image/832/832/jy7kyvk0/electronic-hobby-kit/t/y/6/big-buzzer-with-small-enclosed-piezo-electronic-buzzer-alarm-original-imafggaqnv4bybyg.jpeg?q=70)|![](https://ampere-electronics.com/wp-content/uploads/2021/02/Flash-Light-Red-LED-Active-Buzzer-Beep-Indicator.jpg)|![](https://4.imimg.com/data4/DU/FC/ANDROID-11243559/product-500x500.jpeg)|
 
 # 4.4 GENERATED CONCEPTS
-## DESIGN 1
+## DESIGN 1:
 ![DESIGN 123](https://user-images.githubusercontent.com/97696211/150682377-de477529-55f5-48de-a2b9-913f4f3de6fb.jpg)
-## DESIGN 2
+## DESIGN 2:
 ![DESIGN 2](https://user-images.githubusercontent.com/97696211/150682100-3c3c9c27-da28-4564-8065-1ab0df0dafde.jpg)
-## DESIGN 3
+## DESIGN 3:
 ![DESIGN 333](https://user-images.githubusercontent.com/97696211/150682652-d8bb36d4-7d6a-4c99-9711-c29f28f2a0e3.jpg)
 
 
