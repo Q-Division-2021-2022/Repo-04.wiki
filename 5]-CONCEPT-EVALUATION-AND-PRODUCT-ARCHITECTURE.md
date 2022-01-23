@@ -14,9 +14,9 @@ Ease of use|8|
 Portability|9|					
 Use of standard parts|6|					
 Cost|7|				
-Score(+)|					
-Score (-)|					
-Total	|
+Score(+)|35|					
+Score (-)|-|					
+Total	|35|
 ## 5.1 JUSTIFICATION FOR SCORE GIVEN
 						
 |Design No.|Objective|Score Allocated|Justification for the Score|
