@@ -17,3 +17,57 @@
 		
 # 4.2 FUNCTION TREE
 ![RANGOLI BOT](https://user-images.githubusercontent.com/97696211/150672738-aa02cf65-7d80-45f6-b64b-67ac8babc44f.png)
+
+
+# 4.3 MORPHOLOGICAL CHART
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
