@@ -44,7 +44,7 @@
    3]|    should be light weight|
    
    ###  PROBLEM DEFINITION VERSION 1.1
-    Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly.
+Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly.
     
    ### 3.4  IDENTIFY CLIENT'S CONSTRAINTS
 |Sl. No | Identified constraints| 
