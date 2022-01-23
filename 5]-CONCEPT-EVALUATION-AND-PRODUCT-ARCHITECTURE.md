@@ -21,4 +21,9 @@ Total	|35|36|0|5|-5|
 						
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----------|---------|---------------|---------------------------|	
- 1]|        Safety|        +|         						
+ 1]|        Safety|        +| moderately safe to use|
+||ease of use |+|it involves bit less programing|
+||portability|++|it is very easy to carry|
+||use of standard parts|++|it contains many standard parts like arduino board and etc|
+||cost|-|require many expensive products like sensors and etc|
+        						
