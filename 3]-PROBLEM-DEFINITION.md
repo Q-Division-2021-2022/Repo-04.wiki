@@ -28,7 +28,7 @@
 ### 3.2 BASIC SURVEY AND REQUIREMENTS
 
 |Sl.no|Observation from survey |Requirements| 
- |---| |----------------------| |-----------|
+|-----|------------------------|------------|
 
 1]
 
