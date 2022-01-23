@@ -29,12 +29,11 @@
 
 |Sl.no|Observation from survey |Requirements| 
 |-----|------------------------|------------|
-
-1]| cost|  Machine should be built with minimum budget|
-
-
-
-
+ 1]|   cost|                    machine should be built with minimum budget
+ 2]|   weight of machine|       it should be easy to carry and transportable
+ 3]|   number of operations|    the machine should work fine at least 12-14 times
+ 4]|   materials used to build| materials used to build must be non-toxic
+ 5]|   number of designs drawn at a time| the one selected design drawn at a time
 
 
 
