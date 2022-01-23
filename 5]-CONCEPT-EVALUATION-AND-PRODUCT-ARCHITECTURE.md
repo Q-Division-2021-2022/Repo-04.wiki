@@ -9,11 +9,11 @@
 # PUGH CHART:
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-Safety	|				
-Ease of use|					
-Portability|					
-Use of standard parts|					
-Cost|					
+Safety	|5|				
+Ease of use|8|					
+Portability|9|					
+Use of standard parts|6|					
+Cost|7|				
 Score(+)|					
 Score (-)|					
 Total	|
