@@ -47,8 +47,7 @@ Total	|35|36|0|5|-5|
 
 ## 5.3 PRODUCT ARCHITECTURE
 ## 5.4 FUNCTION CLUSTERING
-        ![FUNCTION CLUSTRING](https://user-images.githubusercontent.com/97696211/150693277-7007678d-6f11-44b9-9450-32666313b0c2.png)
-
+        ![FUNCTION CLUSTRING](https://user-images.githubusercontent.com/97696211/150693417-54cfb8b7-e34f-41cf-811c-3a91076070ea.png)
 
 
 
