@@ -1,5 +1,5 @@
-RANGOLI BOT
-|S.No.|CONCEPT/IDEA|COMPONENTS|LINK |TEAM MEMBER NAME|
+## RANGOLI BOT
+|Sl.No.|CONCEPT/IDEA|COMPONENTS|LINK |TEAM MEMBER NAME|
 |-----|------------|----------|-----|----------------|
 |1|Rangoli Bot|	Arduino board,2200 mAh Battery,Caster wheel, Robot mount, one DC motor, wheels and other mechanical parts|https://www.arnabkumardas.com/diy-project/how-to-make-an-arduino-drawing-machine/|PRATAPKUMAR BHAJANTRI|
 |2|Rangoli Bot|3 Steppers, one DC motor, auduino board and mechanical parts|https://youtu.be/b425VXnXYhY	|RAKSHITH SHETTY|
