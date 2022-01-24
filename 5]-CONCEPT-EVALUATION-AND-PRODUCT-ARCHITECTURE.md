@@ -21,22 +21,22 @@ Total	|35|36|0|5|-5|
 						
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----------|---------|---------------|---------------------------|	
- |1|        Safety|        plus| moderately safe to use|
+ |1]|        Safety|        plus| moderately safe to use|
 ||ease of use |plus|it involves bit less programing|
 ||portability|plus plus|it is very easy to carry|
 ||use of standard parts|plus plus |it contains many standard parts like arduino board and etc|
 ||cost|minus|require many expensive products like sensors and etc|
-|2|safety|datum|this is used as datum|
+|2]|safety|datum|this is used as datum|
 ||ease of use |datum|this is used as datum|
 ||portability|datum|this is used as datum|
 ||use of standard products |datum|this is used as datum|
 ||cost|datum|this is used as datum|
-|3|safety|plus |moderately safe to use |
+|3]|safety|plus |moderately safe to use |
 ||ease of use|plus |less programming needed|
 ||portability|minus |not easy to carry because of its size |
 ||use of standard of parts |minus |no products like arduino board |
 ||cost|plus|it does not require use of expensive products|
-|4|safety|minus|poorlysafe to use|
+|4]|safety|minus|poorlysafe to use|
 ||ease of use |minus|need much complex programming |
 ||portability|plus |easy to carry because of its size(small)|
 ||use of standard parts |plus |use of parts like sensors,ardunio board \
