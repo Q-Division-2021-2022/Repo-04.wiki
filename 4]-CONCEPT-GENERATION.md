@@ -23,7 +23,7 @@
 |SL.NO|SUB FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4| 
 |-----|-------------|------|------|------|------|
 |1|rangoli dispenser|![](https://rukminim1.flixcart.com/image/832/832/k0tw13k0/rangoli-stencil/f/2/m/rangoli-stencil-pack-of-10-100yellow-original-imafkj657zzr678h.jpeg?q=70) stencils|![](https://m.media-amazon.com/images/I/51-soJNm82L._SL1444_.jpg) rangoli pens |![](https://5.imimg.com/data5/CQ/JD/DR/SELLER-95940237/rangoli-roller-500x500.JPG) rangoli roller|![](https://rukminim1.flixcart.com/image/832/832/kerfl3k0/rangoli-stencil/z/p/p/galicha-rangoli-5-line-patta-pack-of-2-ginima-original-imafvdcjzhzwbnyw.jpeg?q=70) rangoli patta |
-|2|movement|![](https://www.robomart.com/image/cache/catalog/RM0583/4-double-white-screw-mount-tyre-for-arduino-raspberry-pi-robotics-robot-tyres-and-wheel-rm0583-by-robomart-6_0_1_228x228_46859.jpg) wheel |
+|2|movement|![](https://www.robomart.com/image/cache/catalog/RM0583/4-double-white-screw-mount-tyre-for-arduino-raspberry-pi-robotics-robot-tyres-and-wheel-rm0583-by-robomart-6_0_1_228x228_46859.jpg) wheel |![](https://www.festo.com/group/en/repo/assets/00706-bionicwheelbot-1532x900px.jpg) legs |![](https://3.imimg.com/data3/TN/PA/MY-3906868/plummer-blocks-250x250.jpg) chain wheel|![](https://www.faulhaber.com/fileadmin/user_upload_global/markets/factory_automation/Evocortex_autonomous_transport_system/wt_EvoRobot_frei.jpg) wheels and roller combined|
 
 # 4.4 GENERATED CONCEPTS
 ## DESIGN 1:
