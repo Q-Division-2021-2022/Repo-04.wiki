@@ -39,9 +39,11 @@
 ###  3.3 IDENTIFYING CLIENT'S OBJECTIVES   
    |Sl.no| Objectives|
    |-----|-----------|
-   1]|    Should be user friendly|
-   2]|    should be portable|
-   3]|    should be light weight|
+   1]| Safety |  
+   2]|  Ease of use |
+   3]| Portability  |
+  4]|Use of standard parts|
+  5]| Cost|
    
    ###  PROBLEM DEFINITION VERSION 1.1
 Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly.
