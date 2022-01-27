@@ -16,7 +16,8 @@
 12]||		Check the availability of colour|
 		
 # 4.2 FUNCTION TREE
-![RANGOLI BOT](https://user-images.githubusercontent.com/97696211/150672738-aa02cf65-7d80-45f6-b64b-67ac8babc44f.png)
+![fn tree](https://user-images.githubusercontent.com/97696211/151424422-210475e5-7bd7-4663-a05b-cd34a9f1b2d0.png)
+
 
 
 # 4.3 MORPHOLOGICAL CHART
