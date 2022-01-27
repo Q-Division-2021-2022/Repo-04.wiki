@@ -11,9 +11,8 @@
 7]||		Move the bot backwards|
 8]||		Move the bot to the left|
 9]||		Move the bot to the right||
-10]||		Place a sensor when rangoli gets over|
-11]||		Check the availability of rangoli|
-12]||		Check the availability of colour|
+10]||Check the availability of rangoli|		
+11]||Check the availability of colour|
 		
 # 4.2 FUNCTION TREE
 ![fn tree](https://user-images.githubusercontent.com/97696211/151424422-210475e5-7bd7-4663-a05b-cd34a9f1b2d0.png)
