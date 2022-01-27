@@ -40,11 +40,11 @@
    |Sl.no| Objectives|
    |-----|-----------|
    1]| Safety |  
-   2]| Portability  |
-  3]|Use of standard parts|
-  4]| aesthetic |
-   5]|weight of rangoli bot|
-   6]|single design/multi design|
+   2]| ease of use  |
+  3]|Portability |
+  4]|Use of standard parts| 
+  5]|​aesthetic |
+   6]|cost|
 
 
    ###  PROBLEM DEFINITION VERSION 1.1
