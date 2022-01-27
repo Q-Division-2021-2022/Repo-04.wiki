@@ -73,10 +73,10 @@ Design a rangoli bot, which is able to draw Required rangoli, should be light we
 3]|Machine should alert if rangoli is empty|
  
 
-### PROBLEM DEFINITION VERSION 1.3
-Build a Rangoli bot which should indicate when Rangoli is over in the container, have design and plane white pattern should have choice of two designs and has to indicate when the design is complete
-     
-        
+### PROBLEM DEFINITION VERSION 1.3 
+Design a rangoli bot, which is able to draw free handed rangoli, user friendly and light weight,portable,usage of standard parts. cost of machine should be within 2500.It should draw design with 2-3 colours, It should complete design within 3 minits, draw a single design at once. Capacity of machine should be 200g, size is 1ft×1ft×1ft.machine should make a signal once stars working, machine should make signal when design complete.
+
+
  
 
 
