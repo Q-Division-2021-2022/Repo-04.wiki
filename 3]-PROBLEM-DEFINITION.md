@@ -40,16 +40,15 @@
    |Sl.no| Objectives|
    |-----|-----------|
    1]| Safety |  
-   2]|  Ease of use |
-   3]| Portability  |
-  4]|Use of standard parts|
-  5]| Cost|
-   6]|weight of rangoli bot|
-   7]|single design/multi design|
+   2]| Portability  |
+  3]|Use of standard parts|
+  4]| aesthetic |
+   5]|weight of rangoli bot|
+   6]|single design/multi design|
 
 
    ###  PROBLEM DEFINITION VERSION 1.1
-Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly, weight of the rangoli bot should be lightweight and easily portable,safety to use, it should be made of standard parts.
+Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly, weight of the rangoli bot should be lightweight and easily portable,safety to use, it should be made of standard parts, it should be aesthetically beautiful.
     
    ### 3.4  IDENTIFY CLIENT'S CONSTRAINTS
 |Sl. No | Identified constraints| 
