@@ -44,9 +44,12 @@
    3]| Portability  |
   4]|Use of standard parts|
   5]| Cost|
-   
+   6]|weight of rangoli bot|
+   7]|single design/multi design|
+
+
    ###  PROBLEM DEFINITION VERSION 1.1
-Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly.
+Design a rangoli bot, which is able to draw Required rangoli, should be light weight and user friendly, weight of the rangoli bot should be lightweight and easily portable,safety to use, it should be made of standard parts.
     
    ### 3.4  IDENTIFY CLIENT'S CONSTRAINTS
 |Sl. No | Identified constraints| 
@@ -55,12 +58,12 @@ Design a rangoli bot, which is able to draw Required rangoli, should be light we
   2]|Machine dimensions should be 1 cubic ft|
   3]| machine should be maximum 500 gm|
   4]| machine should design one rangoli at a time |
-  5]| machine should take maximum 5 minutes to complete one design|
+  5]| machine should take maximum 10 minutes to complete one design|
       
        
 
    ###    PROBLEM DEFINITION VERSION 1.2
-   Design a Rangoli Bot  which is able to draw Required rangoli, should be light weight and user friendly. Machine must not exceed the budget of Rs3000 & dimensions must not exceed 1ft by 1ft by 1ft. Should be able to store at least 200gm of rangoli with 2 available color options, and should complete one design in 2 mins.
+   Design a Rangoli Bot  which is able to draw Required rangoli, should be light weight and user friendly. Machine must not exceed the budget of Rs2500 & dimensions must not exceed 1ft by 1ft by 1ft. Should be able to store at least 50-100gm of rangoli with 2-3 available color options, and should complete one design withins 10mins.
      
 
 ### 3.5 ESTABLISH FUNCTIONS 
@@ -74,7 +77,7 @@ Design a rangoli bot, which is able to draw Required rangoli, should be light we
  
 
 ### PROBLEM DEFINITION VERSION 1.3 
-Design a rangoli bot, which is able to draw free handed rangoli, user friendly and light weight,portable,usage of standard parts. cost of machine should be within 2500.It should draw design with 2-3 colours, It should complete design within 3 minits, draw a single design at once. Capacity of machine should be 200g, size is 1ft×1ft×1ft.machine should make a signal once stars working, machine should make signal when design complete.
+Design a rangoli bot, which is able to draw free handed rangoli, user friendly and light weight,portable,usage of standard parts. cost of machine should be within 2500.It should draw design with 2-3 colours, It should complete design within 10 minutes, draw a single design at once. Capacity of machine should be 50g, size is 1ft×1ft×1ft.machine should make a signal once stars working, machine should make signal when design completes.
 
 
  
