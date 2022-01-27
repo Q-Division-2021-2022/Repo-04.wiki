@@ -22,7 +22,7 @@
 # 4.3 MORPHOLOGICAL CHART
 |SL.NO|SUB FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4| 
 |-----|-------------|------|------|------|------|
-|1|draw rangoli|![](https://rukminim1.flixcart.com/image/832/832/k0tw13k0/rangoli-stencil/f/2/m/rangoli-stencil-pack-of-10-100yellow-original-imafkj657zzr678h.jpeg?q=70) stencils|![](https://m.media-amazon.com/images/I/51-soJNm82L._SL1444_.jpg) rangoli pens |![](https://5.imimg.com/data5/CQ/JD/DR/SELLER-95940237/rangoli-roller-500x500.JPG)
+|1|draw rangoli|![](https://rukminim1.flixcart.com/image/832/832/k0tw13k0/rangoli-stencil/f/2/m/rangoli-stencil-pack-of-10-100yellow-original-imafkj657zzr678h.jpeg?q=70) stencils|![](https://m.media-amazon.com/images/I/51-soJNm82L._SL1444_.jpg) rangoli pens |![](https://5.imimg.com/data5/CQ/JD/DR/SELLER-95940237/rangoli-roller-500x500.JPG) rangoli roller|![](https://rukminim1.flixcart.com/image/832/832/kerfl3k0/rangoli-stencil/z/p/p/galicha-rangoli-5-line-patta-pack-of-2-ginima-original-imafvdcjzhzwbnyw.jpeg?q=70) rangoli patta |
 
 # 4.4 GENERATED CONCEPTS
 ## DESIGN 1:
