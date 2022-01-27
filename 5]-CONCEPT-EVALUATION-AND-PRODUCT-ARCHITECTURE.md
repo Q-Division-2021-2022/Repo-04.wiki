@@ -63,8 +63,9 @@ Total	|35|36|0|5|-5|
 
 
 ## 5.5 INTERACTION BETWEEN SUBSYSTEMS
-  ![subsystems ](https://user-images.githubusercontent.com/97696211/150772385-f67823e1-694c-41ac-a800-574d64b67c4f.jpg)      
-	
+![subsystems  (2)](https://user-images.githubusercontent.com/97696211/151433039-cb3ab23e-b4cf-463a-8f92-40c92c724771.jpg)
+
+
 					
 # THANK YOU...!!
 
