@@ -22,7 +22,7 @@
 # 4.3 MORPHOLOGICAL CHART
 |SL.NO|SUB FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4| 
 |-----|-------------|------|------|------|------|
-|1|draw rangoli|![](https://rukminim1.flixcart.com/image/832/832/k0tw13k0/rangoli-stencil/f/2/m/rangoli-stencil-pack-of-10-100yellow-original-imafkj657zzr678h.jpeg?q=70)
+|1|draw rangoli|![](https://rukminim1.flixcart.com/image/832/832/k0tw13k0/rangoli-stencil/f/2/m/rangoli-stencil-pack-of-10-100yellow-original-imafkj657zzr678h.jpeg?q=70) stencil
 
 # 4.4 GENERATED CONCEPTS
 ## DESIGN 1:
