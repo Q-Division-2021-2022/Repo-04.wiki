@@ -4,28 +4,28 @@
 
 |Sl.no|Questions|Answers|Objectives|Functions|Constraints|
 |-----|---------|-------|----------|---------|-----------|
-1|   What is the budget ?| 2500/-|||yes 	|		
-2|   What should be the size of Rangoi Bot ?|	1ft*1ft*1ft|||yes|			
-3|	Do you want to get indicated whether it is on/off with LED light ?|YES|	|yes||
-4|	it should be self working or semi automatic ?|Semi-automatic|	yes|||
-5|	How the Rangoli bot should look ?|Aesthetic|	yes|||	
-6|	Single design / Multi design rangoli ?|Multi design	| yes|||		
-7|	How much quantity of rangoli should each compartment hold ?| almost 50g	|||yes|
-8|	It should work on hard surface / smooth surface ?|Both|	yes|||	
-9|	Do you want music to be played while dispensing Rangoli ?|YES||yes||	
-10|	Do you want to get indicated when the container is empty ?|YES||yes||		 	
-11|	What should be the time taken to complete rangoli ?|max 10 min|||yes|
-12|	Do you want to get indicated if there is a barrier ?|YES||yes||
-13|	Do you want to get indicated when the rangoli desing is completd ?|Yes|	|yes||	
-14|	Do you want to clean the ground before dispensing Rangoli ?|YES||yes||	
-15|	What should be the weight of Rangoli Bot ?|light weight & easily portable|yes|||	 		
-16|	How should be the operating of Bot ?|User friendly|yes|||	 	
-17|	When do you need the Rangoli Bot ?|within 3 months|||yes|
+1]|   What is the budget ?| 2500/-|||yes 	|		
+2]|   What should be the size of Rangoli Bot ?|	1ft*1ft*1ft|||yes|			
+3]|	Do you want to get indicated whether it is on/off with LED light ?|YES|	|yes||
+4]|	it should be self working or semi automatic ?|Semi-automatic|	yes|||
+5]|	How the Rangoli bot should look ?|Aesthetic|	yes|||	
+6]|	Single design / Multi design rangoli ?|Multi design	| yes|||		
+7]|	How much quantity of rangoli should each compartment hold ?| almost 50g	|||yes|
+8]|	It should work on hard surface / smooth surface ?|Both|	yes|||	
+9]|	Do you want music to be played while dispensing Rangoli ?|YES||yes||	
+10]|	Do you want to get indicated when the container is empty ?|YES||yes||		 	
+11]|	What should be the time taken to complete rangoli ?|max 10 min|||yes|
+12]|	Do you want to get indicated if there is a barrier ?|YES||yes||
+13]|	Do you want to get indicated when the rangoli desing is completd ?|Yes|	|yes||	
+14]|	Do you want to clean the ground before dispensing Rangoli ?|YES||yes||	
+15]|	What should be the weight of Rangoli Bot ?|light weight & easily portable |yes|||	 		
+16]|	How should be the operating of Bot ?|User friendly |yes|||	 	
+17]|	When do you need the Rangoli Bot ?|within 3 months |||yes|
 
 ### 3.2 BASIC SURVEY AND REQUIREMENTS
 
-|Sl.no|Observation from survey |Requirements| 
-|-----|------------------------|------------|
+|Sl.no | Observation from survey |Requirements| 
+|------|-------------------------|------------|
  1]|   cost|                    machine should be built with minimum budget
  2]|   weight of machine|       it should be easy to carry and transportable
  3]|   number of operations|    the machine should work fine at least 12-14 times
@@ -73,56 +73,7 @@ Design a rangoli bot, which is able to draw Required rangoli, should be light we
  
 
 ### PROBLEM DEFINITION VERSION 1.3 
-Design a rangoli bot, which is able to draw free handed rangoli, user friendly and light weight,portable,usage of standard parts. cost of machine should be within 2500.It should draw design with 2-3 colours, It should complete design within 10 minutes, draw a single design at once. Capacity of machine should be 50g, size is 1ft×1ft×1ft.machine should make a signal once stars working, machine should make signal when design completes.
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Design a rangoli bot, which is able to draw free handed rangoli, user friendly and light weight,portable,usage of standard parts. cost of machine should be within 2500.It should draw design with 2-3 colours, It should complete design within 10 minutes, draw a single design at once. Capacity of machine should be 50g, size is 1ft×1ft×1ft.machine should make a signal once stars working, machine should make signal when design gets completed.
 
 
 
