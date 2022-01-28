@@ -4,7 +4,7 @@
 
 |Sl.no|Questions|Answers|Objectives|Functions|Constraints|
 |-----|---------|-------|----------|---------|-----------|
-1]|   What is the budget ?| 2500/-|||yes 	|		
+1]|   What is the budget ?| Within 2500/-|||yes 	|		
 2]|   What should be the size of Rangoli Bot ?|	1ft*1ft*1ft|||yes|			
 3]|	Do you want to get indicated whether it is on/off with LED light ?|YES|	|yes||
 4]|	it should be self working or semi automatic ?|Semi-automatic|	yes|||
