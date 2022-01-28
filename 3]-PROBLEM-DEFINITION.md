@@ -1,29 +1,26 @@
 ## NEED STATEMENT: 
 ###  "UK gruha seva"is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor.
 ### 3.1 QUESTIONS AND ANSWERS
-|Sl.no|Questions|Answers|Objective/Function/Constraint|
-|-----|---------|-------|-----------------------------|
-1]|What is the budget ?|	2500/-|	Constraint|
-2] |What should be the size of Rangoli Bot ?|	1ft*1ft*1ft|Constraint|			
-3]| What is the shape of the Rangoli bot ?|	Spherical|Objective|		
-4]|Do you want to get indicated whether it is on/off with LED light ?| yes|Function|
-5]|It should be self working or semi automatic ?|Semi-automatic	|Function|
-6]|How many colours should be added at a single time ?|	3|Constraint|	
-7]|How the Rangoli bot should look?|Aesthetic|Objective|
-8]|Single design / Multi design rangoli ?|Multi design|	Objective|          		
-9]|How much quantity of rangoli should each compartment hold ? | 50g|Constraint|		          
-10]|It should work on hard surface / smooth surface?|Both|Function|       		
-11]|Do you want music to be played while dispensing Rangoli?|yes|Function|			
-12]|Do you want to get indicated when the container is empty?|yes|Function|			         
-13]|What should be the time taken to complete rangoli ?|10 min|Constraint|	         
-14]|Do you need compartment to differentiate colours ?|yes|Function|
-15]|Do you want to get indicated if there is a barrier?|yes|Function|				
-16]|Do you want to get indicated when the rangoli desing is completed ?|yes|Function|			
-17]|Do you want to clean the ground before dispensing Rangoli?|yes|Function|
-18]|What should be the weight of Rangoli Bot?|light weight & easily portable| Objective|    	
-19]|How should be the operating of Bot ?|User friendly| Objective|       		
-20]|What warranty period do you expect ?|2 years|Constraint|			         
-21]|When do you need the Rangoli Bot ?| 3 months|Constraint|	
+
+|Sl.no|Questions|Answers|
+|-----|---------|-------|
+1|   What is the budget ?| 2500/-	|		
+2|   What should be the size of Rangoi Bot ?|	1ft*1ft*1ft|			
+3|	Do you want to get indicated whether it is on/off with LED light ?|YES|	
+4|	it should be self working or semi automatic ?|Semi-automatic|	
+5|	How the Rangoli bot should look ?|Aesthetic|		
+6|	Single design / Multi design rangoli ?|Multi design	| 		
+7|	How much quantity of rangoli should each compartment hold ?| almost 50g	|
+8|	It should work on hard surface / smooth surface ?|Both|		
+9|	Do you want music to be played while dispensing Rangoli ?|YES|	
+10|	Do you want to get indicated when the container is empty ?|YES|		 	
+11|	What should be the time taken to complete rangoli ?|max 10 min|
+12|	Do you want to get indicated if there is a barrier ?|YES|
+13|	Do you want to get indicated when the rangoli desing is completd ?|Yes|		
+14|	Do you want to clean the ground before dispensing Rangoli ?|YES|	
+15|	What should be the weight of Rangoli Bot ?|light weight & easily portable|	 		
+16|	How should be the operating of Bot ?|User friendly|	 	
+17|	When do you need the Rangoli Bot ?|within 3 months|
 
 ### 3.2 BASIC SURVEY AND REQUIREMENTS
 
