@@ -1,9 +1,9 @@
 # 4.1 ESTABLISHING FUNCTIONS
  ##  FUNCTION IN PERSPECTIVE OF USER AND DESIGNER
 | SL NO.| USER PERSPECTIVE| DESIGNER PERSPECTIVE|
-|------|----------------|--------------------|
-1]|Make a rangoli Design|	Place a container to store the rangoli |
-2]|Machine should have a choice of two to three designs|Refill the colour|
+|-------|-----------------|---------------------|
+1]|Make a rangoli Design|Place a container to store the rangoli |
+2]|Machine should have a choice of two to three designs |Refill the colour|
 3]|Indication when rangoli gets over |	Place the holder|
 4]|Indication when the design gets completed|	Pour the rangoli in appropriate quantity
 5]||		 Move the bot|
