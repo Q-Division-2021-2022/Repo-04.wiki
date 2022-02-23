@@ -40,8 +40,8 @@
    2]| ease of use  |
   3]|Portability |
   4]|Use of standard parts| 
-  5]|​aesthetic |
-   6]|cost|
+  5]|​cost |
+
 
 
    ###  PROBLEM DEFINITION VERSION 1.1
