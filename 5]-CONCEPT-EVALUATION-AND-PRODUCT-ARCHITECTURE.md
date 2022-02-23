@@ -1,6 +1,6 @@
 ##  Assign weights to the objectives:
 |Sl. No|Objectives|Weights|
-|------|---------|-------|
+|------|--------|-|-------|
 1]|Safety|5|
 2]|Ease of use|	8|
 3]|Portability|	9|
@@ -45,15 +45,7 @@ Total	|35|36|0|5|-5|
 ## 5.2 SELECTED DESIGN
 ![DESIGN 1234](https://user-images.githubusercontent.com/97696211/150692767-647b29f2-adc2-488c-a22e-47b10f3cca8c.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
-|Sl. No|Objectives Observed|
-|------|-------------------|
-1]|User Friendly| 
-2]|Domestic Use|
-3]|Light Weight|
-4]|Daily Usable|
-5]|Semi-automated|
-6]|Eco Friendly|
-7]|More Efficiancy|
+
 
 
 
@@ -67,7 +59,7 @@ Total	|35|36|0|5|-5|
 
 
 					
-# THANK YOU...!!
+
 
 
        				
