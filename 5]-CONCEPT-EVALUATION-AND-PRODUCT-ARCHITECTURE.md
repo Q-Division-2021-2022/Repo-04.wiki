@@ -1,6 +1,6 @@
 ##  Assign weights to the objectives:
 |Sl. No|Objectives|Weights|
-|------|--------|-|-------|
+|------|----------|-------|
 1]|Safety|5|
 2]|Ease of use|	8|
 3]|Portability|	9|
