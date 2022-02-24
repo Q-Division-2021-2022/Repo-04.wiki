@@ -16,4 +16,4 @@
 9]| Base (Round Plates) | Acrylic sheet| thickness 10mm-15mm, high strength, tough| 3| 45-60/-| Cutting and Bending|
 10]|Arms| Acrylic sheet| thickness 10mm-15mm, high strength, tough| 4| 50-60/-| Cutting and Bending|
                                          
-                                       # THANK YOU..!! 
+                                       #THANK YOU..!! 
