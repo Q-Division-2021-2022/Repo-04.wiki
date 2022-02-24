@@ -5,13 +5,13 @@
 # 4]BILL OF MATERIALS:!
 |Sl. no.| Part name | part made of | Description about part| quantity| cost| Fabrication (if needed)|
 |-------|-----------|--------------|-----------------------|---------|-----|------------------------|
-|1]| Arduino Board | AVR microcontroller, flash memory, pins|100.52mm of length and 53.3mm width, it is a microcontroller| 1|750-800/-|   -  |
+|1]| Dispenser | plastic condiment squeeze bottles| a long cylindrical part ends with cone in bottom,5-6cm in length| 1| 30-40/-| cutting |
 2]| Servomotor| Gears, DC motor, Potentiometer| 5 gm-cm,360' rotation | 3|120-150/-(each)| -|
 3]| DC motor| Stationary set of magnets, iron core, metal sheet|12v, 10rpm, 360' rotation | 1| 60-80/-|-|
 4]|IR sensor| Pyroelectric component, resistors, capacitors| it works in infrared wavelength 780nm| 1|60-80/-|-|
 5]|LED lights| it is made of gallium, arsenic and indium. | they use light and heat more efficiently| 4-5|75-85 (each)|-|
-6]| Dispenser | plastic condiment squeeze bottles| a long cylindrical part ends with cone in bottom,5-6cm in length| 1| 30-40/-| cutting |
+6]| Arduino Board | AVR microcontroller, flash memory, pins|100.52mm of length and 53.3mm width, it is a microcontroller| 1|750-800/-|   -  |
 7]| Long screws| iron| about 80mm-100mm in length| 4| 20-30/- (each)| molding|
 8]|small screws| iron| about 40mm-50mm  in length | 8-10| 10-15/-| molding|
-9]| Round Plates| Acrylic sheet| thickness 10mm-15mm, high strength, tough| 3| 45-60/-| Cutting and Bending|
+9]| Base (Round Plates) | Acrylic sheet| thickness 10mm-15mm, high strength, tough| 3| 45-60/-| Cutting and Bending|
 10]|Arms| Acrylic sheet| thickness 10mm-15mm, high strength, tough| 4| 50-60/-| Cutting and Bending|
