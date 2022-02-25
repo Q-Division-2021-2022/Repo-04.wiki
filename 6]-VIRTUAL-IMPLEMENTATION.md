@@ -1,8 +1,9 @@
 # 1] 3D MODEL:
+## 
 # 2]CIRCUIT DIAGRAM:
 ![circuit diagram](https://user-images.githubusercontent.com/97696211/155563161-77707a38-52dc-449b-bcb7-4e851961895e.jpg)
 # 3]FLOW CHART:
-# 4]BILL OF MATERIALS:!
+# 4]BILL OF MATERIALS:
 |Sl. no.| Part name | part made of | Description about part| quantity| cost| Fabrication (if needed)|
 |-------|-----------|--------------|-----------------------|---------|-----|------------------------|
 |1]| Dispenser | plastic condiment squeeze bottles| a long cylindrical part ends with cone in bottom,5-6cm in length| 1| 30-40/-| cutting |
