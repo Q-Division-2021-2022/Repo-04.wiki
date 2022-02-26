@@ -4,6 +4,8 @@
 ## Designing Unit:
 ### IR Sensor:
 ![Screenshot (121)](https://user-images.githubusercontent.com/97696211/155857016-bdefa1b1-4313-40c8-aaee-3f7ec2278aa8.png)
+### DC Motor:
+![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
 
 
 # 2]CIRCUIT DIAGRAM:
