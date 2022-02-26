@@ -2,6 +2,9 @@
 ## Basal Part:
 ![Screenshot (113)](https://user-images.githubusercontent.com/97696211/155845727-a7bb7bfc-f08a-4cdc-a78f-1508200ebca1.png)
 ## Designing Unit:
+### IR Sensor:
+![Screenshot (121)](https://user-images.githubusercontent.com/97696211/155857016-bdefa1b1-4313-40c8-aaee-3f7ec2278aa8.png)
+
 
 # 2]CIRCUIT DIAGRAM:
 ![circuit diagram](https://user-images.githubusercontent.com/97696211/155563161-77707a38-52dc-449b-bcb7-4e851961895e.jpg)
