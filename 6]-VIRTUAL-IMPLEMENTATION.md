@@ -1,12 +1,14 @@
 # 1] 3D MODEL:
-## Basal Part:
+## Basal Part with DC motor:
+![Screenshot (123)](https://user-images.githubusercontent.com/97696211/155866067-965f9f74-9301-45e5-901f-dbc2d65a7b6d.png)
 
 ## Designing Unit:
+## Sensing Unit:
 ### IR Sensor:
 ![Screenshot (121)](https://user-images.githubusercontent.com/97696211/155857016-bdefa1b1-4313-40c8-aaee-3f7ec2278aa8.png)
-### DC Motor:
+## DC Motor:
 ![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
-### SERVO Motor:
+## SERVO Motor:
 ![Screenshot (122)](https://user-images.githubusercontent.com/97696211/155865928-806486e8-6563-4db3-94b2-69bb4a6e40f3.png)
 
 
