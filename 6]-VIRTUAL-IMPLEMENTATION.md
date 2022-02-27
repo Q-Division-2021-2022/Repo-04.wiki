@@ -12,6 +12,8 @@
 ![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
 ## SERVO Motor:
 ![Screenshot (122)](https://user-images.githubusercontent.com/97696211/155865928-806486e8-6563-4db3-94b2-69bb4a6e40f3.png)
+### Arduino Fixer:
+![arduino fixer](https://user-images.githubusercontent.com/97696211/155872622-6b742cdb-bdb4-43e9-b878-5f9a2bc18814.png)
 
 
 # 2]CIRCUIT DIAGRAM:
