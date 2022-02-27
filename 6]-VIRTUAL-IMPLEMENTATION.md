@@ -3,10 +3,11 @@
 ![Screenshot (123)](https://user-images.githubusercontent.com/97696211/155866067-965f9f74-9301-45e5-901f-dbc2d65a7b6d.png)
 
 ## Designing Unit:
-![arm arm joint](https://user-images.githubusercontent.com/97696211/155869685-88b3ef61-e423-46af-8efb-a9b79e3eecb4.png)
-## Sensing Unit:
+![arm base joint](https://user-images.githubusercontent.com/97696211/155869811-01ff1619-4add-46e6-bdc5-e90eee2330ba.png)
+## Indication Unit:
 ### IR Sensor:
 ![Screenshot (121)](https://user-images.githubusercontent.com/97696211/155857016-bdefa1b1-4313-40c8-aaee-3f7ec2278aa8.png)
+## Storage Unit:
 ## DC Motor:
 ![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
 ## SERVO Motor:
