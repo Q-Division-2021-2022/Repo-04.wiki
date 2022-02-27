@@ -6,6 +6,8 @@
 ![Screenshot (121)](https://user-images.githubusercontent.com/97696211/155857016-bdefa1b1-4313-40c8-aaee-3f7ec2278aa8.png)
 ### DC Motor:
 ![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
+### SERVO Motor:
+![Screenshot (122)](https://user-images.githubusercontent.com/97696211/155865928-806486e8-6563-4db3-94b2-69bb4a6e40f3.png)
 
 
 # 2]CIRCUIT DIAGRAM:
