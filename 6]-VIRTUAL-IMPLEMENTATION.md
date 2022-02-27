@@ -15,8 +15,7 @@
 ### Arduino Fixer:
 ![arduino fixer](https://user-images.githubusercontent.com/97696211/155872622-6b742cdb-bdb4-43e9-b878-5f9a2bc18814.png)
 ### Screws And Bolts:
-
-
+![screws and bolts](https://user-images.githubusercontent.com/97696211/155872711-0f23910c-a1f1-42da-a5dd-3f139983a96c.png)
 # 2]CIRCUIT DIAGRAM:
 ![circuit diagram](https://user-images.githubusercontent.com/97696211/155563161-77707a38-52dc-449b-bcb7-4e851961895e.jpg)
 # 3]FLOW CHART:
