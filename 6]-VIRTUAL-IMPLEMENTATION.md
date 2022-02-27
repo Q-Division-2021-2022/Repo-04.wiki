@@ -11,7 +11,7 @@
 ## DC Motor:
 ![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
 ## SERVO Motor:
-
+![Screenshot (129)](https://user-images.githubusercontent.com/97696211/155878682-8bf3432d-a84d-4757-b0cc-760b09fac8cd.png)
 ### Arduino Fixer:
 ![arduino fixer](https://user-images.githubusercontent.com/97696211/155872622-6b742cdb-bdb4-43e9-b878-5f9a2bc18814.png)
 ### Screws And Bolts:
