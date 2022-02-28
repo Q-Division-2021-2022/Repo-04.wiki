@@ -22,6 +22,7 @@
 ![FINAL CIRCUITE DAIGRAM (1)](https://user-images.githubusercontent.com/97696211/155878569-8b5b9daf-febe-4a9f-a11e-c46d2e62e37a.png)
 
 # 3]FLOW CHART:
+![flow chart2](https://user-images.githubusercontent.com/97696211/155958242-ae4d3ac8-0dc2-4946-a6c3-d1aba0158a9a.jpg)
 # 4]BILL OF MATERIALS:
 |Sl. no.| Part name | part made of | Description about part| quantity|  Fabrication (if needed)|
 |-------|-----------|--------------|-----------------------|---------|-------------------------|
