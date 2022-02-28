@@ -11,7 +11,7 @@
 ![dispenser](https://user-images.githubusercontent.com/97696211/155895047-8de243bb-9d09-4e8d-805c-7addcf20e179.jpg)
 ![dispenser 2](https://user-images.githubusercontent.com/97696211/155895125-8edcad6b-1b19-4cf1-ad08-50506a42a252.jpg)
 ## DC Motor:
-![Screenshot (119)](https://user-images.githubusercontent.com/97696211/155857173-c96229b6-40d6-4ae5-aad4-0e30641cac2c.png)
+
 ## SERVO Motor:
 ![Screenshot (129)](https://user-images.githubusercontent.com/97696211/155878682-8bf3432d-a84d-4757-b0cc-760b09fac8cd.png)
 ### Arduino Fixer:
