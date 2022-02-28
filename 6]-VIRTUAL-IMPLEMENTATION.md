@@ -12,6 +12,8 @@
 ![dispenser](https://user-images.githubusercontent.com/97696211/155895047-8de243bb-9d09-4e8d-805c-7addcf20e179.jpg)
 ![dispenser 2](https://user-images.githubusercontent.com/97696211/155895125-8edcad6b-1b19-4cf1-ad08-50506a42a252.jpg)
 ## DC Motor:
+![dc motor](https://user-images.githubusercontent.com/97696211/155962372-4f940d1f-caaa-408d-b3db-aa326577b035.png)
+
 
 ## SERVO Motor:
 ![Screenshot (129)](https://user-images.githubusercontent.com/97696211/155878682-8bf3432d-a84d-4757-b0cc-760b09fac8cd.png)
