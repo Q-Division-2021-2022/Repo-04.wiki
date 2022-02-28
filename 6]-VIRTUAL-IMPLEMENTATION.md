@@ -1,6 +1,7 @@
 # 1] 3D MODEL:
-## Basal Part with DC motor:
-![Screenshot (123)](https://user-images.githubusercontent.com/97696211/155866067-965f9f74-9301-45e5-901f-dbc2d65a7b6d.png)
+## Basal Part:
+
+
 
 ## Designing Unit:
 ![arm base joint](https://user-images.githubusercontent.com/97696211/155869811-01ff1619-4add-46e6-bdc5-e90eee2330ba.png)
