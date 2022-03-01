@@ -12,7 +12,7 @@
 ### IR Sensor:
 ![Screenshot (121)](https://user-images.githubusercontent.com/97696211/155857016-bdefa1b1-4313-40c8-aaee-3f7ec2278aa8.png)
 ## Storage Unit:
-![dispenser 2](https://user-images.githubusercontent.com/97696211/155895125-8edcad6b-1b19-4cf1-ad08-50506a42a252.jpg)
+
 ## DC Motor:
 ![dc motor](https://user-images.githubusercontent.com/97696211/155962372-4f940d1f-caaa-408d-b3db-aa326577b035.png)
 
