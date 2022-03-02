@@ -24,7 +24,9 @@
 ![arduino fixer](https://user-images.githubusercontent.com/97696211/155872622-6b742cdb-bdb4-43e9-b878-5f9a2bc18814.png)
 ### Screws And Bolts:
 ![screws and bolts](https://user-images.githubusercontent.com/97696211/155872711-0f23910c-a1f1-42da-a5dd-3f139983a96c.png)
-##  Assembled Model
+##  Assembled Model:
+![2 0](https://user-images.githubusercontent.com/97696211/156347132-c0bb1801-2b30-4f39-bdb9-61a9d6e1d0f0.png)
+
 # 2]CIRCUIT DIAGRAM:
 ![FINAL CIRCUITE DAIGRAM (1)](https://user-images.githubusercontent.com/97696211/155878569-8b5b9daf-febe-4a9f-a11e-c46d2e62e37a.png)
 
