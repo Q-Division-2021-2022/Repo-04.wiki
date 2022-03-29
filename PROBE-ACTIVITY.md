@@ -1,2 +1,3 @@
-|Sl.no|NAME|INTERESTS|OTHERS|
+|Sl.no|NAME|PHOTOS|INTERESTS|OTHERS|
 |-----|-----|--------|----------|
+ 01|   Aditya| | cricket , reading books
